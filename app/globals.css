@@ -1520,8 +1520,10 @@
     background: var(--lagoon);
     color: var(--paper);
     position: relative;
-    min-height: 320px;
-    aspect-ratio: 1200 / 460;
+    /* Height is set directly, not by aspect-ratio + min-height: that pair makes the browser derive a
+       min-width (320px × ratio) that pushes the map wider than a phone screen. */
+    width: 100%;
+    height: clamp(320px, 38vw, 460px);
   }
   .map svg,
   .map iframe {
@@ -1558,7 +1560,7 @@
       grid-template-columns: 1fr;
     }
     .map {
-      aspect-ratio: 4 / 3;
+      height: clamp(320px, 75vw, 480px);
     }
   }
 
