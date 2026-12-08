@@ -90,7 +90,7 @@ export const pages = {
     description:
       'Visiting Enugu for business or leisure? How to choose between a hotel and a serviced apartment, what to look for in a shortlet, and where The Isle Homes fits in.',
     keywords: ['where to stay in Enugu', 'apartments in Enugu', 'accommodation in Enugu', 'shortlet in Enugu', 'Enugu hotels alternative'],
-    image: 'outdoorLounge' as ImageKey,
+    image: 'facade' as ImageKey,
   },
   airport: {
     path: '/apartment-near-enugu-airport',
@@ -212,7 +212,7 @@ export const guides: Record<Guide['key'], Guide> = {
     label: 'Enugu travel guide',
     title: 'Where to stay in Enugu',
     sub: 'A practical guide to choosing accommodation in Enugu — hotel or serviced apartment — and what to look for before you book.',
-    hero: 'outdoorLounge',
+    hero: 'facade',
     facts,
     sections: [
       {

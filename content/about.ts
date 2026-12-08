@@ -26,7 +26,7 @@ export const about = {
 
   trio: [
     { image: 'bedroomEnSuite' as ImageKey, alt: 'Bedroom with en-suite bathroom' },
-    { image: 'outdoorLounge' as ImageKey, alt: 'Outdoor lounge on the lawn' },
+    { image: 'outdoorLounge' as ImageKey, alt: 'Garden lounge on the lawn' },
     { image: 'kitchen' as ImageKey, alt: 'Modern kitchen' },
   ],
 

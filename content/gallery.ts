@@ -30,27 +30,38 @@ const video = (id: string, key: VideoKey, caption: string): GalleryItem => {
 export const galleryItems: GalleryItem[] = [
   image('spacious-living-room', 'livingWide', 'living'),
   image('master-bedroom', 'bedroomMaster', 'bedrooms'),
+  image('garden-lounge', 'outdoorLounge', 'outdoor'),
   image('fully-equipped-kitchen', 'kitchenWide', 'kitchen'),
   video('walkthrough', 'tour', 'Apartment walkthrough'),
-  image('outdoor-lounge', 'outdoorLounge', 'outdoor'),
+  image('living-room-with-navy-sofa', 'livingNavy', 'living'),
+  image('bedroom-with-red-accents', 'bedroomRed', 'bedrooms'),
+  image('garden-lawn-with-palms', 'garden', 'outdoor'),
   image('living-room-with-smart-tv', 'livingTv', 'living'),
+  image('en-suite-with-illuminated-mirror', 'bathroomMirror', 'bedrooms'),
+  image('modern-kitchen', 'kitchenModern', 'kitchen'),
   image('bedroom-with-en-suite', 'bedroomEnSuite', 'bedrooms'),
+  image('garden-walkway-with-planters', 'gardenWalkway', 'outdoor'),
+  image('entrance-hall-with-plants', 'entrance', 'living'),
   image('glass-walled-en-suite', 'bathroomGlass', 'bedrooms'),
-  image('building-exterior', 'exterior', 'outdoor'),
-  image('kitchen', 'kitchen', 'kitchen'),
-  image('green-bedroom', 'bedroomGreen', 'bedrooms'),
+  image('building-entrance', 'entranceGate', 'outdoor'),
+  image('kitchen-gas-hob-and-oven', 'kitchenHob', 'kitchen'),
+  image('bedroom-with-green-accents', 'bedroomGreenBed', 'bedrooms'),
   image('living-room', 'livingRoom', 'living'),
-  image('covered-courtyard', 'courtyard', 'outdoor'),
+  image('building-exterior', 'exterior', 'outdoor'),
+  image('green-bedroom', 'bedroomGreen', 'bedrooms'),
+  image('marble-staircase', 'staircase', 'living'),
+  image('kitchen', 'kitchen', 'kitchen'),
   image('double-bedroom', 'bedroomDouble', 'bedrooms'),
+  image('living-room-tv-wall', 'livingTvWall', 'living'),
   image('marble-bathroom', 'bathroomMarble', 'bedrooms'),
+  image('covered-courtyard', 'courtyard', 'outdoor'),
   image('hallway', 'hallway', 'living'),
-  image('outdoor-lounge-with-tv', 'outdoorTv', 'outdoor'),
   image('bedroom-with-tv-and-desk', 'bedroomDesk', 'bedrooms'),
+  image('kitchen-sink', 'kitchenSink', 'kitchen'),
   image('bedroom-wall-lights', 'bedroomLamps', 'bedrooms'),
   image('building-facade', 'facade', 'outdoor'),
   image('en-suite-bathroom', 'bathroom', 'bedrooms'),
   image('bedroom-and-en-suite', 'bedroomGlass', 'bedrooms'),
-  image('garden-walkway', 'garden', 'outdoor'),
   image('bedroom-headboard', 'bedroomDetail', 'bedrooms'),
 ];
 
@@ -63,19 +74,22 @@ export const galleryFilters: { key: GalleryFilter; label: string }[] = [
   { key: 'video', label: 'Video' },
 ];
 
-/** The 12 photos that fly through the 3D tunnel (the first 6 on mobile / lite devices). */
+/**
+ * The 12 photos of the gallery intro: they fly through the 3D tunnel on desktop (the first 6 on lite
+ * devices); on mobile they slide past in two rows (the first 6, then the rest).
+ */
 export const tunnelImages: ImageKey[] = [
   'livingWide',
   'bedroomMaster',
-  'kitchenWide',
   'outdoorLounge',
-  'livingTv',
+  'kitchenWide',
+  'livingNavy',
   'bathroomGlass',
   'facade',
-  'bedroomGreen',
-  'courtyard',
+  'bedroomRed',
+  'gardenWalkway',
   'livingRoom',
-  'exterior',
+  'kitchenHob',
   'bedroomEnSuite',
 ];
 

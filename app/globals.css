@@ -1054,6 +1054,49 @@
     opacity: 0.8;
     margin: 14px auto 0;
   }
+  /* Mobile intro: photo rows, shown only ≤820px (matches MQ.mobile). */
+  .tunnel-strips {
+    display: none;
+  }
+  @media (max-width: 820px) {
+    .tunnel {
+      height: auto;
+      padding: 124px 0 clamp(40px, 10vw, 64px);
+    }
+    .tunnel-pin {
+      display: none;
+    }
+    .tunnel-title {
+      position: relative;
+      inset: auto;
+    }
+    .tunnel-title h1 {
+      font-size: clamp(48px, 15vw, 96px);
+    }
+    .tunnel-strips {
+      display: grid;
+      gap: 12px;
+      margin-top: clamp(32px, 9vw, 56px);
+    }
+    .tunnel-row {
+      display: flex;
+      gap: 12px;
+      width: max-content;
+      padding-left: var(--gutter);
+    }
+    .tunnel-row + .tunnel-row {
+      margin-left: -30vw;
+    }
+    .tunnel-row img {
+      width: 62vw;
+      max-width: 420px;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.6);
+    }
+  }
   .filters {
     display: flex;
     gap: 8px;
