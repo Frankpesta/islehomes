@@ -168,7 +168,7 @@ function lodging(): Node {
       'Luxury three-bedroom serviced apartment for short-term lets in a secure, serene setting in Enugu, Nigeria — 4 minutes from Akanu Ibiam International Airport and 10 minutes from the city centre. 24/7 power, complimentary Wi-Fi, en-suite bathrooms, security and concierge.',
     url: abs('/'),
     logo: { '@id': ids.logo },
-    image: (['livingWide', 'bedroomMaster', 'kitchenWide', 'livingTv', 'bathroomGlass', 'gardenWalkway', 'exterior', 'entranceGate'] as ImageKey[]).map(
+    image: (['livingNavy', 'bedroomRed', 'kitchenHob', 'livingTvWall', 'bathroomMirror', 'entrance', 'gardenWalkway', 'entranceGate'] as ImageKey[]).map(
       (k) => imageObject(k),
     ),
     address: postalAddress(),
@@ -205,7 +205,7 @@ function apartment(): Node {
     numberOfBedrooms: 3,
     accommodationCategory: 'Serviced apartment',
     amenityFeature: amenityFeatures(),
-    image: (['livingWide', 'bedroomMaster', 'bathroomGlass', 'kitchenWide'] as ImageKey[]).map((k) => imageObject(k)),
+    image: (['livingNavy', 'bedroomRed', 'bathroomMirror', 'kitchenHob'] as ImageKey[]).map((k) => imageObject(k)),
     containedInPlace: { '@id': ids.lodging },
     address: postalAddress(),
   };

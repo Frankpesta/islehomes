@@ -34,7 +34,7 @@ export const pages = {
     description:
       'The Isle Homes is a luxury 3-bedroom serviced apartment in Enugu, 4 minutes from Akanu Ibiam Airport. 24/7 power, free Wi-Fi, security and concierge.',
     keywords: ['serviced apartment Enugu', 'luxury apartment Enugu', 'shortlet apartment Enugu', '3 bedroom shortlet Enugu'],
-    image: 'livingWide' as ImageKey,
+    image: 'livingNavy' as ImageKey,
   },
   about: {
     path: '/about',
@@ -42,7 +42,7 @@ export const pages = {
     description:
       'A stylish, secure 3-bedroom serviced apartment in Enugu for business and leisure travellers: 4 minutes from Akanu Ibiam Airport and 10 from the city centre.',
     keywords: ['furnished apartment Enugu', 'short let Enugu', 'apartment for business travellers Enugu'],
-    image: 'livingWide' as ImageKey,
+    image: 'bedroomRed' as ImageKey,
   },
   gallery: {
     path: '/gallery',
@@ -50,7 +50,7 @@ export const pages = {
     description:
       'See photos and video of The Isle Homes Enugu: three bedrooms with en-suite bathrooms, a fully equipped kitchen, living spaces, outdoor lounge and garden.',
     keywords: ['Enugu apartment photos', 'shortlet Enugu pictures'],
-    image: 'bedroomMaster' as ImageKey,
+    image: 'entrance' as ImageKey,
   },
   amenities: {
     path: '/amenities',
@@ -58,7 +58,7 @@ export const pages = {
     description:
       'Smart TVs, a fully equipped kitchen, free Wi-Fi, 24/7 power, en-suite bathrooms, CCTV security, airport pickup, a garden and intercom at The Isle Homes Enugu.',
     keywords: ['apartment with 24/7 power Enugu', 'shortlet with wifi Enugu', 'secure apartment Enugu'],
-    image: 'kitchenWide' as ImageKey,
+    image: 'kitchenHob' as ImageKey,
   },
   contact: {
     path: '/contact',
@@ -66,7 +66,7 @@ export const pages = {
     description:
       'Contact The Isle Homes serviced apartment in Enugu, near Akanu Ibiam International Airport, about bookings, corporate stays or airport pickup. We reply promptly.',
     keywords: ['Isle Homes Enugu contact', 'Isle Homes Enugu address'],
-    image: 'exterior' as ImageKey,
+    image: 'entranceGate' as ImageKey,
   },
   book: {
     path: '/book',
@@ -74,7 +74,7 @@ export const pages = {
     description:
       'Request your stay at The Isle Homes, a serviced 3-bedroom shortlet apartment in Enugu. Choose your dates and guests; we confirm availability and rate by email.',
     keywords: ['book apartment Enugu', 'shortlet booking Enugu'],
-    image: 'livingRoom' as ImageKey,
+    image: 'bedroomGreenBed' as ImageKey,
   },
   faq: {
     path: '/faq',
@@ -82,7 +82,7 @@ export const pages = {
     description:
       'Answers about staying at The Isle Homes in Enugu: distance to Akanu Ibiam Airport, airport pickup, 24/7 power, Wi-Fi, security, bedrooms, long stays and booking.',
     keywords: ['Isle Homes Enugu FAQ', 'shortlet Enugu questions'],
-    image: 'livingTv' as ImageKey,
+    image: 'livingTvWall' as ImageKey,
   },
   whereToStay: {
     path: '/where-to-stay-in-enugu',
@@ -90,7 +90,7 @@ export const pages = {
     description:
       'Visiting Enugu for business or leisure? How to choose between a hotel and a serviced apartment, what to look for in a shortlet, and where The Isle Homes fits in.',
     keywords: ['where to stay in Enugu', 'apartments in Enugu', 'accommodation in Enugu', 'shortlet in Enugu', 'Enugu hotels alternative'],
-    image: 'facade' as ImageKey,
+    image: 'gardenWalkway' as ImageKey,
   },
   airport: {
     path: '/apartment-near-enugu-airport',
@@ -98,7 +98,7 @@ export const pages = {
     description:
       'Need somewhere to stay near Akanu Ibiam International Airport? The Isle Homes is a 3-bedroom serviced apartment 4 minutes away, with airport pickup on demand.',
     keywords: ['apartment near Enugu airport', 'hotels near Akanu Ibiam airport', 'stay near Enugu airport', 'airport shortlet Enugu'],
-    image: 'exterior' as ImageKey,
+    image: 'entranceGate' as ImageKey,
   },
 } as const;
 
@@ -212,7 +212,7 @@ export const guides: Record<Guide['key'], Guide> = {
     label: 'Enugu travel guide',
     title: 'Where to stay in Enugu',
     sub: 'A practical guide to choosing accommodation in Enugu — hotel or serviced apartment — and what to look for before you book.',
-    hero: 'facade',
+    hero: 'gardenWalkway',
     facts,
     sections: [
       {
@@ -233,7 +233,7 @@ export const guides: Record<Guide['key'], Guide> = {
           'Privacy for families, colleagues travelling together and couples.',
           'Better value on extended stays, when the extra space really counts.',
         ],
-        image: 'livingWide',
+        image: 'livingNavy',
       },
       {
         heading: 'What to check before you book a shortlet in Enugu',
@@ -255,7 +255,7 @@ export const guides: Record<Guide['key'], Guide> = {
           'The Isle Homes is a stylishly furnished three-bedroom serviced apartment for short-term lets, nestled in a secure and serene setting in Enugu. It sits about 4 minutes from Akanu Ibiam International Airport and 10 minutes from the city centre, with easy access to major businesses, leisure attractions and efficient transport networks.',
           'Every bedroom has its own en-suite bathroom. A large living room and a fully equipped kitchen make it ideal for extended stays, and business travellers have meeting facilities and support services on hand. Power is 24/7, Wi-Fi is complimentary, and security includes CCTV, secure entry and personnel on duty day and night.',
         ],
-        image: 'bedroomMaster',
+        image: 'bedroomRed',
         links: [
           { href: '/gallery', label: 'See the apartment' },
           { href: '/amenities', label: 'All nine amenities' },
@@ -281,7 +281,7 @@ export const guides: Record<Guide['key'], Guide> = {
     label: 'Near Akanu Ibiam International Airport',
     title: 'A serviced apartment 4 minutes from Enugu airport',
     sub: 'Landing late, leaving early, or simply want a short transfer? The Isle Homes is about 4 minutes from Akanu Ibiam International Airport.',
-    hero: 'exterior',
+    hero: 'entranceGate',
     facts,
     sections: [
       {
@@ -296,7 +296,7 @@ export const guides: Record<Guide['key'], Guide> = {
         paragraphs: [
           'Let us take care of your airport transportation needs. Pickup from Akanu Ibiam International Airport is available upon request for an additional fee. Tick “Airport pickup” on the booking form and add your flight number and arrival time; we confirm the details with your booking.',
         ],
-        image: 'courtyard',
+        image: 'gardenWalkway',
         links: [{ href: '/book', label: 'Request a booking with pickup' }],
       },
       {
@@ -310,7 +310,7 @@ export const guides: Record<Guide['key'], Guide> = {
           'Meeting facilities and support services for business travellers.',
           'Concierge services for a hassle-free stay.',
         ],
-        image: 'kitchenWide',
+        image: 'kitchenHob',
         links: [{ href: '/amenities', label: 'See every amenity' }],
       },
       {

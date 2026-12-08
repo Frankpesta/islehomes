@@ -9,7 +9,7 @@ export const about = {
     cta: { href: '/book', label: 'Book with us' },
   },
 
-  wide: { image: 'livingWide' as ImageKey, alt: 'Isle Homes living room' },
+  wide: { image: 'bedroomRed' as ImageKey, alt: 'Isle Homes bedroom with a padded headboard and red accents' },
 
   story: {
     lead: "Experience the ultimate retreat at The Isle Homes Serviced Apartment, nestled in a secure and serene setting. We're pleased to offer our 3-bedroom, stylishly furnished apartment for short-term lets, perfect for business or leisure travelers.",
@@ -25,9 +25,9 @@ export const about = {
   },
 
   trio: [
-    { image: 'bedroomEnSuite' as ImageKey, alt: 'Bedroom with en-suite bathroom' },
+    { image: 'bathroomMirror' as ImageKey, alt: 'Marble en-suite bathroom with an illuminated mirror' },
     { image: 'outdoorLounge' as ImageKey, alt: 'Garden lounge on the lawn' },
-    { image: 'kitchen' as ImageKey, alt: 'Modern kitchen' },
+    { image: 'kitchenModern' as ImageKey, alt: 'Modern kitchen with dark gloss cabinets' },
   ],
 
   stays: {

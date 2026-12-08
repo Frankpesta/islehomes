@@ -9,7 +9,15 @@
  * These are the property's own photos and video (1080 px WebP photos, a 1280×720 MP4 film). When a
  * photo is swapped, update width/height and rewrite the alt/caption to describe the new picture.
  */
-export type MediaImage = { src: string; width: number; height: number; alt: string; caption: string };
+export type MediaImage = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+  /** CSS object-position for tight crops (e.g. a portrait photo in a wide banner). Defaults to the centre. */
+  focus?: string;
+};
 export type MediaVideo = {
   src: string;
   poster: string;
@@ -25,12 +33,13 @@ export type MediaVideo = {
 
 const SUFFIX = 'at The Isle Homes serviced apartment in Enugu';
 
-const img = (file: string, width: number, height: number, caption: string, alt?: string): MediaImage => ({
+const img = (file: string, width: number, height: number, caption: string, alt?: string, focus?: string): MediaImage => ({
   src: `/media/isle-homes-enugu-${file}.webp`,
   width,
   height,
   caption,
   alt: alt ?? `${caption} ${SUFFIX}`,
+  ...(focus ? { focus } : {}),
 });
 
 export const images = {
@@ -52,7 +61,7 @@ export const images = {
   bedroomDouble: img('double-bedroom', 1080, 720, 'Double bedroom', 'Double bedroom with a padded headboard, red throw and floor-length curtains ' + SUFFIX),
   bedroomDesk: img('bedroom-with-tv-and-desk', 1080, 720, 'Bedroom with TV and desk', 'Bedroom with a TV, a work desk and green accents ' + SUFFIX),
   bedroomGlass: img('bedroom-and-en-suite', 1080, 720, 'Bedroom and en-suite', 'Bedroom with a padded headboard beside the glass-walled en-suite bathroom ' + SUFFIX),
-  bedroomRed: img('bedroom-with-red-accents', 1071, 1280, 'Bedroom', 'Bedroom with a padded headboard, wall sconces, red cushions and throw and an upholstered bench ' + SUFFIX),
+  bedroomRed: img('bedroom-with-red-accents', 1071, 1280, 'Bedroom', 'Bedroom with a padded headboard, wall sconces, red cushions and throw and an upholstered bench ' + SUFFIX, '50% 72%'),
   bedroomGreenBed: img('bedroom-with-green-accents', 720, 1280, 'Bedroom', 'Bedroom with green cushions and throw, a padded headboard and an upholstered bench ' + SUFFIX),
   // Bathrooms
   bathroomGlass: img('glass-walled-en-suite', 1080, 720, 'En-suite bathroom', 'Glass-walled en-suite bathroom with marble tiles ' + SUFFIX),
@@ -69,7 +78,7 @@ export const images = {
   exterior: img('building-exterior', 1080, 720, 'Building exterior', 'Modern building exterior and tiled courtyard of The Isle Homes serviced apartment in Enugu'),
   facade: img('building-facade', 1080, 720, 'Building', 'Contemporary white and timber-clad building with potted plants, The Isle Homes, Enugu'),
   courtyard: img('covered-courtyard', 1080, 720, 'Covered courtyard', 'Covered parking and tiled courtyard with plants ' + SUFFIX),
-  entranceGate: img('building-entrance', 720, 1280, 'Building entrance', 'The Isle Apartments sign above the gated entrance, with a lawn and tiled driveway, The Isle Homes, Enugu'),
+  entranceGate: img('building-entrance', 720, 1280, 'Building entrance', 'The Isle Apartments sign above the gated entrance, with a lawn and tiled driveway, The Isle Homes, Enugu', '50% 45%'),
   // Garden
   outdoorLounge: img('garden-lounge', 541, 722, 'Garden lounge', 'Rattan sofas with orange cushions on the garden lawn under a leafy canopy ' + SUFFIX),
   garden: img('garden-lawn-with-palms', 511, 510, 'Garden', 'Garden lawn with palms and tropical plants along the boundary wall ' + SUFFIX),

@@ -42,7 +42,15 @@ export function GuidePage({ guideKey, crumb }: { guideKey: Guide['key']; crumb: 
 
         <MaskReveal className="wide-img">
           <Parallax>
-            <Image src={hero.src} width={hero.width} height={hero.height} alt={hero.alt} sizes="100vw" priority />
+            <Image
+              src={hero.src}
+              width={hero.width}
+              height={hero.height}
+              alt={hero.alt}
+              sizes="100vw"
+              priority
+              style={hero.focus ? { objectPosition: hero.focus } : undefined}
+            />
           </Parallax>
         </MaskReveal>
 

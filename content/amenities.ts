@@ -19,7 +19,7 @@ export const amenityItems: Amenity[] = [
     title: 'Smart TVs',
     short: 'Smart TVs',
     icon: 'tv',
-    image: 'livingTv',
+    image: 'livingTvWall',
     description:
       'Stay entertained and connected with our state-of-the-art Smart TVs, offering a wide range of channels and streaming services for your viewing pleasure.',
   },
@@ -27,7 +27,7 @@ export const amenityItems: Amenity[] = [
     title: 'Fully Equipped Kitchen',
     short: 'Fully Equipped Kitchen',
     icon: 'pot',
-    image: 'kitchenWide',
+    image: 'kitchenModern',
     description:
       'Prepare your favorite meals in the comfort of your own apartment with our fully equipped kitchens, featuring modern appliances, cookware, and utensils for a hassle-free culinary experience.',
   },
@@ -35,7 +35,7 @@ export const amenityItems: Amenity[] = [
     title: 'Complimentary Wireless Broadband Internet Access',
     short: 'Complimentary Wireless Broadband',
     icon: 'wifi',
-    image: 'livingRoom',
+    image: 'livingNavy',
     description:
       'Stay connected and productive with our fast and reliable complimentary wireless broadband internet access, available throughout the apartment and public areas.',
   },
@@ -43,7 +43,7 @@ export const amenityItems: Amenity[] = [
     title: '24/7 Power Supply',
     short: '24/7 Power Supply',
     icon: 'bolt',
-    image: 'hallway',
+    image: 'staircase',
     description:
       'Enjoy uninterrupted comfort and productivity with our 24/7 power supply, ensuring that your appliances and devices are always powered up and ready to use.',
   },
@@ -51,7 +51,7 @@ export const amenityItems: Amenity[] = [
     title: 'En-Suite Bathrooms',
     short: 'En-Suite Bathrooms',
     icon: 'bath',
-    image: 'bathroomGlass',
+    image: 'bathroomMirror',
     description:
       'Indulge in the luxury of your own private en-suite bathroom, complete with modern fixtures, towels, and toiletries for a relaxing and rejuvenating experience.',
   },
@@ -59,7 +59,7 @@ export const amenityItems: Amenity[] = [
     title: 'Security',
     short: 'Security',
     icon: 'shield',
-    image: 'exterior',
+    image: 'entranceGate',
     description:
       'Feel safe and secure with our robust security measures, including CCTV cameras, secure entry systems, and 24/7 personnel to ensure your peace of mind.',
   },
@@ -67,7 +67,7 @@ export const amenityItems: Amenity[] = [
     title: 'Airport Pickup on Demand',
     short: 'Airport Pickup on Demand',
     icon: 'plane',
-    image: 'courtyard',
+    image: 'gardenWalkway',
     extraFee: true,
     description:
       'Let us take care of your airport transportation needs with our convenient pickup service, available upon request for an additional fee.',
@@ -84,7 +84,7 @@ export const amenityItems: Amenity[] = [
     title: 'Intercom Telephone',
     short: 'Intercom Telephone',
     icon: 'phone',
-    image: 'bedroomDesk',
+    image: 'bedroomGreenBed',
     description:
       'Stay connected with our friendly staff with our convenient intercom telephone system, available in every apartment for your communication needs.',
   },

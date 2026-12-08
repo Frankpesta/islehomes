@@ -46,6 +46,7 @@ export default function AboutPage() {
             alt={wide.alt}
             sizes="100vw"
             priority
+            style={wideImg.focus ? { objectPosition: wideImg.focus } : undefined}
           />
         </Parallax>
       </MaskReveal>
