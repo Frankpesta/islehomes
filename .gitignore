@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.react-email/
+.env*.local
+.env
+.env.example
+*.tsbuildinfo
+next-env.d.ts
+playwright-report/
+test-results/
+.vercel

@@ -1,0 +1,53 @@
+import type { ImageKey } from './media';
+
+export const book = {
+  header: {
+    label: 'Book now',
+    title: 'Reserve your stay',
+    sub: 'Tell us your dates. We confirm availability and your rate by email, usually the same day.',
+  },
+  guests: { min: 1, max: 6, default: 2 }, // max: confirm occupancy with the client
+  maxNights: 90,
+  form: {
+    stayTitle: 'Your stay',
+    detailsTitle: 'Your details',
+    checkIn: 'Check-in',
+    checkOut: 'Check-out',
+    guests: 'Guests',
+    fewer: 'Fewer guests',
+    more: 'More guests',
+    purpose: 'Purpose of stay',
+    purposes: ['Leisure', 'Business'] as const,
+    pickupTitle: 'Airport pickup on demand',
+    pickupNote: 'From Akanu Ibiam International Airport — extra fee, confirmed with your booking.',
+    flight: 'Flight number and arrival time',
+    flightPlaceholder: 'e.g. Flight number · 14:30',
+    name: 'Full name',
+    email: 'Email',
+    phone: 'Phone',
+    phoneHint: 'Include your country code, e.g. +234',
+    notes: 'Special requests (optional)',
+    notesPlaceholder: 'Late check-in, meeting set-up, celebrations…',
+    submit: 'Request booking',
+    sending: 'Sending…',
+  },
+  summary: {
+    image: 'livingRoom' as ImageKey,
+    alt: 'The Isle Homes living room',
+    title: 'The Isle Homes · 3-bedroom apartment',
+    checkIn: 'Check-in',
+    checkOut: 'Check-out',
+    nights: 'Nights',
+    guests: 'Guests',
+    pickup: 'Airport pickup',
+    pickupYes: 'Yes · extra fee',
+    pickupNo: 'No',
+    note: 'Rate and availability are confirmed by our team. No payment is taken on this form.',
+  },
+  success: {
+    title: 'Booking request received',
+    confirm: "We'll confirm availability and your rate by email.",
+    refLabel: 'Your reference',
+    again: 'Start a new request',
+  },
+};
