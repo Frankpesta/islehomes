@@ -67,9 +67,12 @@ test('amenities lists all nine, airport pickup has the fee badge', async ({ page
   await expect(list.filter({ hasText: 'Airport Pickup on Demand' }).getByText('Extra fee')).toBeVisible();
 });
 
-test('contact details show the to-be-added chips until supplied', async ({ page }) => {
+test('contact details link to phone, email and WhatsApp', async ({ page }) => {
   await page.goto('/contact');
-  await expect(page.locator('.cinfo .tbd')).toHaveCount(2);
+  await expect(page.locator('.cinfo .tbd')).toHaveCount(0);
+  await expect(page.locator('.cinfo a[href="tel:+2349030807732"]')).toBeVisible();
+  await expect(page.locator('.cinfo a[href="mailto:info@theislehomes.com"]')).toBeVisible();
+  await expect(page.locator('.cinfo a[href^="https://wa.me/2349030807732"]')).toBeVisible();
   await expect(page.locator('.cinfo')).toContainText('1 Ibusa Avenue, Independence Layout');
   await expect(page.getByRole('link', { name: 'Open in Google Maps' })).toHaveAttribute('href', /google\.com\/maps/);
 });

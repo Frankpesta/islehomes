@@ -9,6 +9,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // NEXT_DIST_DIR lets a local production build/test run (e.g. NEXT_DIST_DIR=.next-check) sit beside
+  // a running `pnpm dev` without overwriting its .next folder. Unset everywhere else, including Vercel.
+  distDir: process.env.NEXT_DIST_DIR || '.next',
   reactStrictMode: true,
   poweredByHeader: false,
   images: {

@@ -290,8 +290,8 @@
     white-space: nowrap;
   }
   .logo img {
-    width: 30px;
-    height: 30px;
+    width: 56px;
+    height: auto;
   }
   .links {
     display: flex;
@@ -408,7 +408,7 @@
     color: var(--paper);
   }
   .curtain img {
-    width: 64px;
+    width: 120px;
     height: auto;
     opacity: 0;
   }
@@ -426,33 +426,16 @@
   html.js:not(.rm):not(.boot-failed) .loader {
     display: grid;
   }
-  .loader div {
-    text-align: center;
-    font: 300 clamp(36px, 6vw, 64px) var(--disp);
-  }
-  .loader b {
-    display: block;
-    font: 500 14px var(--txt);
-    opacity: 0.6;
-    margin-top: 14px;
-  }
   .loader .loader-mark {
     display: block;
-    width: clamp(64px, 9vw, 96px);
+    width: clamp(200px, 64vw, 320px);
     height: auto;
-    margin: 0 auto 22px;
-  }
-  html.js .loader .w > span {
-    transform: translateY(110%);
   }
   html.js .loader .loader-mark {
     opacity: 0;
   }
   html.js[data-loader='quick'] .loader .loader-mark {
     opacity: 1;
-  }
-  html.js[data-loader='quick'] .loader .w > span {
-    transform: none;
   }
 
   footer.site-footer {
@@ -2335,5 +2318,85 @@
 @layer components {
   .guide-body ul {
     list-style: disc;
+  }
+}
+
+/* Phone numbers never break across lines. */
+@layer components {
+  a[href^='tel:'] {
+    white-space: nowrap;
+  }
+}
+
+/* Floating WhatsApp button (every page). Under the nav (50), menu, curtain, lightbox and calendar. */
+@layer components {
+  .wa-fab {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, calc(env(safe-area-inset-bottom) + 12px));
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    height: 56px;
+    min-width: 56px;
+    padding: 0 14px;
+    border-radius: 999px;
+    background: #25d366;
+    color: #fff;
+    text-decoration: none;
+    font: 600 15px var(--txt);
+    box-shadow: 0 12px 28px -10px rgba(6, 20, 22, 0.55);
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+    animation: wa-in 0.6s cubic-bezier(0.2, 0.8, 0.2, 1.2) 1.2s both;
+  }
+  .wa-fab svg {
+    width: 28px;
+    height: 28px;
+    flex: none;
+  }
+  .wa-fab-label {
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    transition:
+      max-width 0.3s ease,
+      opacity 0.2s ease,
+      margin 0.3s ease;
+  }
+  .wa-fab:hover,
+  .wa-fab:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px -10px rgba(6, 20, 22, 0.6);
+  }
+  .wa-fab:focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 3px;
+  }
+  /* Desktop: the label slides out on hover / keyboard focus. */
+  @media (hover: hover) and (min-width: 821px) {
+    .wa-fab:hover .wa-fab-label,
+    .wa-fab:focus-visible .wa-fab-label {
+      max-width: 160px;
+      opacity: 1;
+      margin: 0 4px 0 10px;
+    }
+  }
+  @keyframes wa-in {
+    from {
+      opacity: 0;
+      transform: translateY(16px) scale(0.8);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .wa-fab {
+      animation: none;
+      transition: none;
+    }
+    .wa-fab-label {
+      transition: none;
+    }
   }
 }

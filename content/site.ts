@@ -4,19 +4,23 @@
  */
 export const site = {
   name: 'The Isle Homes',
-  shortName: 'Isle Homes',
+  shortName: 'The Isle Homes',
   legalName: 'The Isle Homes Serviced Apartment',
   tagline: 'Serviced apartment · Enugu',
   city: 'Enugu',
   country: 'Nigeria',
   /**
-   * Logo files (public/brand). Swap the files for the client's logo; see docs/BRAND.md.
-   * The mark shows on the loading screen, in the nav and on the page-transition curtain.
+   * Logo files (public/brand), all generated from main-logo.jpeg by `pnpm brand`; see docs/BRAND.md.
+   * `mark` (house + waves, reverse colours) shows in the nav, on the page-transition curtain and on share
+   * cards; `loaderLogo` (the full logo, reverse colours) on the loading screen. Both sit on lagoon.
    */
   brand: {
-    mark: '/brand/isle-homes-logo-mark.svg',
-    markWidth: 40,
-    markHeight: 40,
+    mark: '/brand/isle-homes-mark-reverse.png',
+    markWidth: 528,
+    markHeight: 275,
+    loaderLogo: '/brand/isle-homes-logo-reverse.png',
+    loaderLogoWidth: 798,
+    loaderLogoHeight: 512,
     logo: '/brand/isle-homes-logo.png',
     logoWidth: 512,
     logoHeight: 512,
@@ -27,9 +31,11 @@ export const site = {
 
 
   contact: {
-    phone: '' as string, // TBD, e.g. '+234 800 000 0000'
-    email: '' as string, // TBD
-    whatsapp: '' as string, // TBD: digits only with country code, e.g. '2348000000000'. The WhatsApp link shows once set.
+    /** International format (0903 080 7732 locally), so tel: links and structured data work from abroad too. */
+    phone: '+234 903 080 7732' as string,
+    email: 'info@theislehomes.com' as string,
+    /** Digits only with country code. Drives the contact-page link and the floating WhatsApp button. */
+    whatsapp: '2349030807732' as string,
     address: '1 Ibusa Avenue, Independence Layout' as string,
     addressNote: 'Enugu, near Akanu Ibiam International Airport',
     mapFallbackQuery: 'Akanu Ibiam International Airport, Enugu',
@@ -51,8 +57,6 @@ export const site = {
 
   menuFootnote: 'The Isle Homes Serviced Apartment · Enugu',
 
-  loader: { word: 'Isle Homes', place: 'Enugu' },
-
   footer: {
     wordmark: 'Isle Homes',
     title: 'The Isle Homes Serviced Apartment',
@@ -70,6 +74,13 @@ export const site = {
     emailLabel: 'Email',
     location: 'Enugu, Nigeria',
     rights: 'The Isle Homes. All rights reserved.',
+  },
+
+  /** Floating WhatsApp button (every page). `message` pre-fills the chat. */
+  whatsappWidget: {
+    label: 'Chat with us on WhatsApp',
+    short: 'Chat with us',
+    message: "Hello, I'd like to enquire about a stay at The Isle Homes.",
   },
 
   tbdLabel: 'To be added',

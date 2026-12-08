@@ -79,8 +79,8 @@ Thank you for reaching out! We value your inquiry and will respond promptly. To 
 
 We appreciate your time and look forward to connecting with you soon!
 
-- Phone number: **TBD**
-- Email: **TBD**
+- Phone number: 09030807732 (also WhatsApp)
+- Email: info@theislehomes.com
 - Address: 1 Ibusa Avenue, Independence Layout, Enugu, Enugu State, Nigeria (near Akanu Ibiam International Airport)
 - Contact form: Full name, Email, Phone (optional), Subject, Message
 - Map: Google Maps embed of the address

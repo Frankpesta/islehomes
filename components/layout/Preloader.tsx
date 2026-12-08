@@ -3,14 +3,14 @@
 import { useRef } from 'react';
 import { gsap, useGSAP } from '@/lib/gsap';
 import { markRevealed } from '@/lib/intro';
+import Image from 'next/image';
 import { site } from '@/content/site';
-import { BrandMark } from '@/components/ui/BrandMark';
 
 const VISITED_KEY = 'ih-visited';
 
 /**
- * Loading screen: the apartment's logo on the lagoon panel. The mark scales in, "Isle Homes" rises,
- * then the panel slides up (≤ 1.6 s). Swap the logo in public/brand (see docs/BRAND.md).
+ * Loading screen: the full logo (reverse colours) on the lagoon panel. It wipes up into view while
+ * settling from a slight zoom, holds briefly, then the panel slides up (≤ 1.6 s). See docs/BRAND.md.
  * The full intro plays on the first visit of a session; later hard loads get a quick lift that
  * also hides the hydration frame. Hidden by CSS without JS and under reduced motion.
  */
@@ -45,12 +45,9 @@ export function Preloader() {
       if (!quick) {
         tl.fromTo(
           '.loader-mark',
-          { opacity: 0, scale: 0.6, rotate: -12 },
-          { opacity: 1, scale: 1, rotate: 0, duration: 0.6, ease: 'expo.out' },
-        )
-          .fromTo('.w > span', { yPercent: 110, y: 0 }, { yPercent: 0, duration: 0.7, ease: 'expo.out' }, 0.15)
-          .fromTo('b', { opacity: 0 }, { opacity: 0.6, duration: 0.35 }, '-=0.3')
-          .to({}, { duration: 0.05 });
+          { opacity: 0, scale: 1.08, clipPath: 'inset(100% 0% 0% 0%)' },
+          { opacity: 1, scale: 1, clipPath: 'inset(0% 0% 0% 0%)', duration: 0.9, ease: 'expo.out' },
+        ).to({}, { duration: 0.25 });
       }
       tl.add(markRevealed).to(el, { yPercent: -100, duration: quick ? 0.6 : 0.65, ease: 'expo.inOut' });
     },
@@ -59,13 +56,15 @@ export function Preloader() {
 
   return (
     <div className="loader" ref={ref} aria-hidden="true">
-      <div>
-        <BrandMark size={96} className="loader-mark" priority />
-        <span className="w">
-          <span>{site.loader.word}</span>
-        </span>
-        <b>{site.loader.place}</b>
-      </div>
+      <Image
+        src={site.brand.loaderLogo}
+        width={site.brand.loaderLogoWidth}
+        height={site.brand.loaderLogoHeight}
+        alt=""
+        className="loader-mark"
+        sizes="(max-width: 600px) 64vw, 320px"
+        priority
+      />
     </div>
   );
 }

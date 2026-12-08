@@ -124,7 +124,7 @@ test('llms.txt and the web manifest are served', async ({ request }) => {
   expect(text).toContain('Akanu Ibiam International Airport');
   expect(text).toContain('## Frequently asked questions');
   const manifest = await request.get('/manifest.webmanifest');
-  expect((await manifest.json()).short_name).toBe('Isle Homes');
+  expect((await manifest.json()).short_name).toBe('The Isle Homes');
 });
 
 test('Open Graph images render as 1200×630 PNGs', async ({ request }) => {

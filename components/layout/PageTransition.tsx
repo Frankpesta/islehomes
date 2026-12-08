@@ -98,7 +98,7 @@ export function PageTransition({ children }: { children: ReactNode }) {
     <Ctx.Provider value={api}>
       {children}
       <div className="curtain" ref={curtain} aria-hidden="true">
-        <BrandMark ref={mark} size={64} />
+        <BrandMark ref={mark} size={120} />
       </div>
     </Ctx.Provider>
   );

@@ -57,7 +57,14 @@ export function PageMotion({ children }: { children: ReactNode }) {
 
           // Fade-up batches
           const ups = $$('[data-up]');
-          gsap.set(ups, { opacity: 0, y: 50, rotateX: -12, transformPerspective: 900 });
+          // No 3D tilt on tall blocks (e.g. the booking form): in perspective their far edge
+          // projects wider than the screen and pushes the page sideways on phones.
+          gsap.set(ups, {
+            opacity: 0,
+            y: 50,
+            rotateX: (_i: number, el: HTMLElement) => (el.offsetHeight > window.innerHeight * 0.6 ? 0 : -12),
+            transformPerspective: 900,
+          });
           ScrollTrigger.batch(ups, {
             start: 'top 90%',
             once: true,

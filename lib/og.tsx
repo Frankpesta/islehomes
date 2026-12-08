@@ -45,7 +45,7 @@ export async function ogImage(key: PageKey) {
   const [bg, mark, fraunces, manropeSemi, manropeMed] = await Promise.all([
     // next/og can't decode WebP: read the photo's JPEG twin from assets/og (`pnpm og:photos`).
     readFile(join(process.cwd(), 'assets/og', `${parse(photo.src).name}.jpg`)).then((b) => `data:image/jpeg;base64,${b.toString('base64')}`),
-    dataUrl(site.brand.mark, 'image/svg+xml'),
+    dataUrl(site.brand.mark, 'image/png'),
     readFile(join(process.cwd(), 'assets/fonts/Fraunces-Light.ttf')),
     readFile(join(process.cwd(), 'assets/fonts/Manrope-SemiBold.ttf')),
     readFile(join(process.cwd(), 'assets/fonts/Manrope-Medium.ttf')),
@@ -70,7 +70,7 @@ export async function ogImage(key: PageKey) {
         />
         <div style={{ position: 'absolute', left: 64, top: 52, display: 'flex', alignItems: 'center', color: '#f5f3ef' }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={mark} alt="" width={56} height={56} />
+          <img src={mark} alt="" width={108} height={Math.round((108 * site.brand.markHeight) / site.brand.markWidth)} />
           <div style={{ marginLeft: 16, fontSize: 34, fontFamily: 'Fraunces', fontWeight: 300 }}>{site.name}</div>
         </div>
         <div style={{ position: 'absolute', left: 64, right: 64, bottom: 56, display: 'flex', flexDirection: 'column', color: '#f5f3ef' }}>

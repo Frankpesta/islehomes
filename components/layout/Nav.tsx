@@ -22,7 +22,7 @@ export function Nav() {
     <>
       <nav className="nav" aria-label="Main">
         <TransitionLink href="/" className="logo" aria-label={`${site.shortName} home`} onClick={close}>
-          <BrandMark priority />
+          <BrandMark size={56} priority />
           {site.shortName}
         </TransitionLink>
         <ul className="links">

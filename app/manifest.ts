@@ -15,7 +15,7 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ['travel', 'lifestyle'],
     icons: [
       { src: site.brand.logo, sizes: `${site.brand.logoWidth}x${site.brand.logoHeight}`, type: 'image/png' },
-      { src: '/icon.svg', sizes: 'any', type: 'image/svg+xml' },
+      { src: '/icon.png', sizes: '512x512', type: 'image/png' },
     ],
   };
 }
