@@ -115,6 +115,9 @@ test('sitemap lists every page with images and videos; robots points to it', asy
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toMatch(/Sitemap: https?:\/\/.+\/sitemap\.xml/);
   expect(robots).not.toMatch(/Disallow: \/_next/);
+  // Production builds must never advertise localhost (Search Console rejects those URLs).
+  expect(xml).not.toContain('localhost');
+  expect(robots).not.toContain('localhost');
 });
 
 test('llms.txt and the web manifest are served', async ({ request }) => {

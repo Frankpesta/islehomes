@@ -62,7 +62,7 @@ Titles, descriptions and keywords live in `content/seo.ts`.
 1. **More photos.** Add them to `public/media`, register width/height, `alt` and `caption` in `content/media.ts`, then run `pnpm og:photos`. Worth adding: every bedroom, each bathroom, kitchen, living room, dining, garden, building exterior, entrance/security, the views by day and at dusk.
 2. **Name, address, phone (NAP)** in `content/site.ts`: exact street address, phone in `+234…` format, email, WhatsApp, and **geo coordinates** (drop a pin in Google Maps and copy the lat/long). This must match the Google Business Profile character for character.
 3. **Check-in/out times** and the confirmed maximum occupancy.
-4. **Domain**: set `NEXT_PUBLIC_SITE_URL` (e.g. `https://theislehomes.com`) in Vercel *production* only. Pick www or apex and redirect the other in Vercel → Domains.
+4. **Domain**: the canonical domain is `site.url` in `content/site.ts` (`https://www.theislehomes.com`); `NEXT_PUBLIC_SITE_URL` only overrides it. Pick www or apex and redirect the other in Vercel → Domains.
 5. **Logo**: replace the files in `public/brand` (see `docs/BRAND.md`).
 6. Have the client review the new copy marked *SEO draft* in `docs/CONTENT.md`.
 

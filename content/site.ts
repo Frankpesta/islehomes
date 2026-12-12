@@ -7,6 +7,8 @@ export const site = {
   shortName: 'The Isle Homes',
   legalName: 'The Isle Homes Serviced Apartment',
   tagline: 'Serviced apartment · Enugu',
+  /** Canonical origin (the apex domain redirects here). Feeds canonicals, sitemap, robots, OG and JSON-LD. */
+  url: 'https://www.theislehomes.com',
   city: 'Enugu',
   country: 'Nigeria',
   /**
