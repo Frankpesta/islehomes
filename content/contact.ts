@@ -17,8 +17,8 @@ export const contact = {
     phone: 'Phone number',
     email: 'Email',
     address: 'Address',
-    whatsapp: 'WhatsApp',
-    whatsappCta: 'Message us on WhatsApp',
+    instagram: 'Instagram',
+    instagramCta: 'Follow us on Instagram',
   },
   form: {
     title: 'Send us a message',

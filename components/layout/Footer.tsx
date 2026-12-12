@@ -45,6 +45,12 @@ export function Footer() {
               {footer.emailLabel}{' '}
               {contact.email ? <a href={`mailto:${contact.email}`}>{contact.email}</a> : <Tbd />}
             </span>
+            <span className="fline">
+              {footer.instagramLabel}{' '}
+              <a href={site.instagram.url} target="_blank" rel="noopener noreferrer">
+                {site.instagram.handle}
+              </a>
+            </span>
             <span className="fline">{footer.location}</span>
           </div>
         </div>

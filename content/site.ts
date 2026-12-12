@@ -29,7 +29,9 @@ export const site = {
   },
 
   /** Official profiles, for structured data (sameAs) and the footer. Add URLs once they exist. */
-  social: [] as { name: string; url: string }[],
+  social: [{ name: 'Instagram', url: 'https://www.instagram.com/theislehomes/' }] as { name: string; url: string }[],
+  /** Instagram profile: contact-page card and footer. */
+  instagram: { handle: '@theislehomes', url: 'https://www.instagram.com/theislehomes/' },
 
 
   contact: {
@@ -74,6 +76,7 @@ export const site = {
     reachLabel: 'Reach us',
     phoneLabel: 'Phone',
     emailLabel: 'Email',
+    instagramLabel: 'Instagram',
     location: 'Enugu, Nigeria',
     rights: 'The Isle Homes. All rights reserved.',
   },

@@ -2,9 +2,9 @@ import { contact } from '@/content/contact';
 import { site } from '@/content/site';
 import { Reveal } from '@/components/motion/primitives';
 import { Tbd } from '@/components/ui/Tbd';
-import { ChatIcon, MailIcon, PhoneIcon, PinIcon } from '@/components/ui/icons';
+import { InstagramIcon, MailIcon, PhoneIcon, PinIcon } from '@/components/ui/icons';
 
-/** Phone (tel:), email (mailto:), address, and WhatsApp once a number is set. Missing values show <Tbd/>. */
+/** Phone (tel:), email (mailto:), address and Instagram. Missing values show <Tbd/>. */
 export function ContactInfo() {
   const c = site.contact;
   const t = contact.info;
@@ -31,17 +31,15 @@ export function ContactInfo() {
           {c.address ? c.address : <Tbd />} · {c.addressNote}
         </span>
       </Reveal>
-      {c.whatsapp ? (
-        <Reveal>
-          <ChatIcon />
-          <span>
-            <b>{t.whatsapp}</b>
-            <a href={`https://wa.me/${c.whatsapp}`} target="_blank" rel="noopener noreferrer">
-              {t.whatsappCta}
-            </a>
-          </span>
-        </Reveal>
-      ) : null}
+      <Reveal>
+        <InstagramIcon />
+        <span>
+          <b>{t.instagram}</b>
+          <a href={site.instagram.url} target="_blank" rel="noopener noreferrer">
+            {t.instagramCta}
+          </a>
+        </span>
+      </Reveal>
     </div>
   );
 }
