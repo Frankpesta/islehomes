@@ -34,7 +34,6 @@ export const metadata: Metadata = {
   title: { default: pages.home.title, template: `%s · ${site.name} Enugu` },
   description: pages.home.description,
   applicationName: site.name,
-  alternates: { canonical: '/' },
   category: 'travel',
   creator: site.name,
   publisher: site.name,
