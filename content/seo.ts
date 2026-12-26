@@ -10,11 +10,11 @@ import type { ImageKey } from './media';
 
 /** Bump when a page's content meaningfully changes: feeds sitemap <lastmod> and Article dates. */
 export const updated = {
-  home: '2026-12-07',
-  about: '2026-12-07',
-  gallery: '2026-12-07',
-  amenities: '2026-12-07',
-  contact: '2026-12-07',
+  home: '2026-12-08',
+  about: '2026-12-08',
+  gallery: '2026-12-08',
+  amenities: '2026-12-08',
+  contact: '2026-12-12',
   book: '2026-12-07',
   faq: '2026-12-07',
   whereToStay: '2026-12-07',
